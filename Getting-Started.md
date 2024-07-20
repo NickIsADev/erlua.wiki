@@ -29,8 +29,21 @@ ERLua provides some custom functions, which are not actual endpoints of the http
 
 Parameters beginning with a question mark indicate that it is *optional*.
 
+**To take a look at what one of the functions returns, it is heavily recommended to use pretty-print (built into Luvit, `p()`) to view the responses of these functions. For example, you can do `p(erlua.Players(apikey))` to see the response.**
+
 ## Endpoints
 `erlua.Server(apikey, ?globalkey)`
-> **Returns:** DecodedJSONBody or [Error](<https://github.com/NickIsADev/erlua/wiki/Error>)
+> *This method returns the server information, or an [Error](https://github.com/NickIsADev/erlua/wiki/Error).*
+
+`erlua.Players(apikey, ?globalkey)`
+> *This method returns an array of players, or an [Error](https://github.com/NickIsADev/erlua/wiki/Error).*
+
+`erlua.Vehicles(apikey, ?globalkey)`
+> *This method returns an array of vehicles spawned in-game, or an [Error](https://github.com/NickIsADev/erlua/wiki/Error).*
 
 ## Customs
+`erlua.TrollUsernames(apikey, ?globalkey)`
+> *This method returns an array of players who have a Username starting with `all` or `others`, or an [Error](https://github.com/NickIsADev/erlua/wiki/Error).*
+
+`erlua.NotInDiscord([Guild](<https://github.com/Sinisterrectus/Discordia/wiki/Guild>), apikey, ?globalkey)`
+> *This method returns an array of players who were not found in the specified [Guild](<https://github.com/Sinisterrectus/Discordia/wiki/Guild>), or an [Error](https://github.com/NickIsADev/erlua/wiki/Error).*
