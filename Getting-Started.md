@@ -29,10 +29,8 @@ ERLua provides some custom functions, which are not actual endpoints of the http
 
 Parameters beginning with a question mark indicate that it is *optional*.
 
-A **DecodedJSONBody** consists of the decoded JSON response of the API's endpoint. A function returning **Result** indicates that the request **failed**. You can check if the returned response is a Result by checking if response.code exists.
-
 ## Endpoints
 `erlua.Server(apikey, ?globalkey)`
-> **Returns:** DecodedJSONBody or Result
+> **Returns:** DecodedJSONBody or Error
 
 ## Customs
