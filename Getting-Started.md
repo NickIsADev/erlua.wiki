@@ -1,0 +1,38 @@
+# Getting Started with ERLua
+To get started with ERLua, you need to first install the library using Lit:
+```sh
+$ lit install NickIsADev/erlua
+```
+
+Next, we need to initialize ERLua, using 
+```lua
+local erlua = require("erlua")
+```
+
+If you have a Global Key provided by PRC, you can initialize it with:
+```lua
+erlua:SetGlobalKey("Your global key")
+```
+Additionally, you can use your Global Key on individual requests, usually the second or third parameter.
+
+Now, we need to declare our ER:LC API key. We can do so on individual requests, or, we can set a default API key.
+
+Setting a default API key:
+```lua
+erlua:SetAPIKey("Your API key")
+```
+
+
+
+# Requests/Functions
+ERLua provides some custom functions, which are not actual endpoints of the https://api.policeroleplay.community. **Endpoint** functions are functions that grab data directly from the endpoint and return the response. **Custom** functions are functions that grab data from Endpoint functions, process that data, format it/modify it to fit the function's purpose, and return the processed data. An example of an Endpoint function is `erlua.Server()`, and a Custom function example could be `erlua.TrollUsernames()`.
+
+Parameters beginning with a question mark indicate that it is *optional*.
+
+A **DecodedJSONBody** consists of the decoded JSON response of the API's endpoint. A function returning **Result** indicates that the request **failed**. You can check if the returned response is a Result by checking if response.code exists.
+
+## Endpoints
+`erlua.Server(apikey, ?globalkey)`
+> **Returns:** DecodedJSONBody or Result
+
+## Customs
