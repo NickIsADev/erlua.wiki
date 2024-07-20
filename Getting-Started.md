@@ -31,6 +31,6 @@ Parameters beginning with a question mark indicate that it is *optional*.
 
 ## Endpoints
 `erlua.Server(apikey, ?globalkey)`
-> **Returns:** DecodedJSONBody or Error
+> **Returns:** DecodedJSONBody or [Error](<https://github.com/NickIsADev/erlua/wiki/Error>)
 
 ## Customs
