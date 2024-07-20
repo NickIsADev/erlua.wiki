@@ -45,5 +45,5 @@ Parameters beginning with a question mark indicate that it is *optional*.
 `erlua.TrollUsernames(apikey, ?globalkey)`
 > *This method returns an array of players who have a Username starting with `all` or `others`, or an [Error](https://github.com/NickIsADev/erlua/wiki/Error).*
 
-`erlua.NotInDiscord([Guild](<https://github.com/Sinisterrectus/Discordia/wiki/Guild>), apikey, ?globalkey)`
+`erlua.NotInDiscord(Guild, apikey, ?globalkey)`
 > *This method returns an array of players who were not found in the specified [Guild](<https://github.com/Sinisterrectus/Discordia/wiki/Guild>), or an [Error](https://github.com/NickIsADev/erlua/wiki/Error).*
