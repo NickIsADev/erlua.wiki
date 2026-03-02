@@ -1,5 +1,1 @@
-# ERLua
-ERLua provides many features that allow you to easily access the ER:LC API. Some of ERLua's features include:
-> - Dynamic ratelimit handling
-> - Custom functions
-> - Global Key support
+**erlua** is an asynchronous ERLC API library and wrapper written in Lua for the Luvit runtime. On this wiki, you can find guides and references on how to use the library.
